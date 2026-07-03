@@ -1,0 +1,6 @@
+{
+  "name": "Retro Space Invaders Multiplayer",
+  "description": "Un videojuego 2D multijugador competitivo de estilo pixel art retro para dos jugadores usando HTML5 Canvas y Socket.io.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
